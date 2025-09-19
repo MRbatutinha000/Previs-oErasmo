@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap');
+/* weather-style.css */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Bangers", system-ui;
+    box-sizing: border-box;
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+body {
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.principal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.caixa-maior {
+    background-color: rgba(255, 255, 255, 0.9);
+    width: 95%;
+    max-width: 720px;
+    padding: 2rem;
+    border-radius: 2rem;
+    border: 5px solid #000;
+    position: relative;
+    overflow: hidden;
+}
+
+.caixa-maior::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 10px;
+    z-index: 1;
+}
+
+.titulo {
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    border-radius: 50px;
+    background-color: #000;
+    padding: 1rem;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    color: white;
+    box-shadow: 0 5px 0 #900;
+    border: 3px solid #000;
+    position: relative;
+    margin-top: 1.5rem;
+}
+
+.campo-pesquisa {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+    gap: 10px;
+}
+
+.input-cidade {
+    border: 3px solid #000;
+    padding: 0.8rem;
+    border-radius: 24px;
+    font-size: 1.5rem;
+    background-color: #f0f0f0;
+    width: calc(100% - 120px);
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.Pesquisar {
+    padding: 0.8rem 1.5rem;
+    border-radius: 2rem;
+    cursor: pointer;
+    font-size: 1.5rem;
+    background-color: #4CAF50;
+    color: white;
+    border: 3px solid #000;
+    text-shadow: 2px 2px 0 #000;
+    box-shadow: 0 5px 0 #388E3C;
+    transition: all 0.1s;
+}
+
+.Pesquisar:hover {
+    background-color: #45a049;
+    transform: translateY(2px);
+    box-shadow: 0 3px 0 #388E3C;
+}
+
+.Pesquisar:active {
+    transform: translateY(5px);
+    box-shadow: 0 0px 0 #388E3C;
+}
+
+.caixa-menor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 1.5rem;
+}
+
+.cidade {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 0 #ccc;
+}
+
+.temperatura {
+    font-size: 4rem;
+    font-weight: bold;
+    margin: 1rem 0;
+    color: #77ff00e1;
+    text-shadow: 3px 3px 0 #000;
+}
+
+.Descricao {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    text-transform: capitalize;
+    color: #1565C0;
+}
+
+.icone-tempo {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-size: 80px;
+    line-height: 120px;
+}
+
+.Umidade, .vento {
+    margin-top: 1rem;
+    font-size: 1.5rem;
+    color: #167dc6;
+}
+
+.info-adicional {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background-color: #FFEB3B;
+    border-radius: 15px;
+    border: 3px solid #000;
+}
+
+.loading {
+    display: none;
+    font-size: 1.5rem;
+    margin: 1rem 0;
+}
+
+.error-message {
+    color: #D32F2F;
+    font-size: 1.5rem;
+    margin: 1rem 0;
+    display: none;
+}
+
